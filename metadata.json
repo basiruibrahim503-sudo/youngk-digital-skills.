@@ -1,0 +1,6 @@
+{
+  "name": "YOUNGK DIGITAL SKILLS",
+  "description": "Comprehensive digital skills training institute data management system for students, staff, courses, attendance, payments, examinations, certificates, and institutional reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
